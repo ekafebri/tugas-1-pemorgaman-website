@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stok Bahan Ajar - SITTA UT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color: #1a438e;">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center" href="dashboard.html">
+                <img src="assets/logo-ut.png" alt="Logo" width="40" class="me-2">
+                <span class="fw-bold">SITTA UT</span>
+            </a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="stok.html">Informasi Bahan Ajar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tracking.html">Tracking Pengiriman</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+<div class="card border-0 shadow-sm p-4 mb-5" style="border-radius: 15px;">
+    <div class="d-flex align-items-center mb-4">
+        <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px;">
+            <i class="bi bi-plus-lg"></i>
+        </div>
+        <h5 class="fw-bold mb-0">Tambah Katalog Baru</h5>
+    </div>
+<form id="formTambahStok" class="row g-4 align-items-end">
+    <div class="col-md-2">
+        <label class="form-label small fw-bold text-dark mb-2">Kode Buku</label>
+        <input type="text" id="newKode" class="form-control shadow-sm" 
+               placeholder="ASIP4301" required 
+               style="border: 2px solid #212529 !important; height: 48px; border-radius: 10px; background-color: #fff;">
+    </div>
+    <div class="col-md-4">
+        <label class="form-label small fw-bold text-dark mb-2">Nama Buku</label>
+        <input type="text" id="newNama" class="form-control shadow-sm" 
+               placeholder="Nama Mata Kuliah" required 
+               style="border: 2px solid #212529 !important; height: 48px; border-radius: 10px; background-color: #fff;">
+    </div>
+    <div class="col-md-2">
+        <label class="form-label small fw-bold text-dark mb-2">Jenis</label>
+        <select id="newJenis" class="form-select shadow-sm" 
+                style="border: 2px solid #212529 !important; height: 48px; border-radius: 10px; background-color: #fff;">
+            <option value="BMP">BMP</option>
+            <option value="Non-BMP">Non-BMP</option>
+        </select>
+    </div>
+    <div class="col-md-2">
+        <label class="form-label small fw-bold text-dark mb-2">Edisi</label>
+        <input type="number" id="newEdisi" class="form-control shadow-sm" 
+               placeholder="1" required 
+               style="border: 2px solid #212529 !important; height: 48px; border-radius: 10px; background-color: #fff;">
+    </div>
+    <div class="col-md-2">
+        <label class="form-label small fw-bold text-dark mb-2">Jumlah Stok</label>
+        <input type="number" id="newStok" class="form-control shadow-sm" 
+               placeholder="0" required 
+               style="border: 2px solid #212529 !important; height: 48px; border-radius: 10px; background-color: #fff;">
+    </div>
+
+    <div class="col-md-4">
+        <label class="form-label small fw-bold text-dark mb-2">Lokasi UPBJJ</label>
+        <select id="newLokasi" class="form-select shadow-sm" 
+                style="border: 2px solid #212529 !important; height: 48px; border-radius: 10px; background-color: #fff;">
+            <option value="0JKT01">Jakarta (0JKT01)</option>
+            <option value="0TMP01">Tangerang (0TMP01)</option>
+            <option value="0SBY02">Surabaya (0SBY02)</option>
+        </select>
+    </div>
+
+    <div class="col-md-4"></div> <div class="col-md-4">
+        <button type="submit" class="btn btn-primary w-100 fw-bold shadow-sm" 
+                style="height: 48px; border-radius: 10px; border: 2px solid #0d6efd;">
+            <i class="bi bi-save me-2"></i>Simpan ke Katalog
+        </button>
+    </div>
+</form>
+
+</div>
+        
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="fw-bold" style="color: #1a438e;">Katalog Stok Bahan Ajar</h3>
+            <span class="badge bg-primary p-2" id="totalJenisBuku">0 Jenis Buku</span>
+        </div>
+
+        <div id="daftarStok" class="row g-4 mb-5">
+            </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

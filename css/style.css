@@ -1,0 +1,219 @@
+/* Latar Belakang Biru dengan Pola Garis (Grid) */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center; /* Menengahkan secara vertikal */
+    justify-content: center; /* Menengahkan secara horizontal */
+    background-color: #1a438e;
+    padding: 50px 20px; /* Memberikan jarak 50px dari atas dan bawah layar */
+    background-color: #1a438e; /* Warna biru dasar */
+    /* Pola Grid sesuai gambar */
+    background-image: 
+        linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+    background-size: 40px 40px; 
+}
+
+/* Kotak Putih  login*/
+.login-card {
+    background: #ffffff;
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 4px;
+    /* Memberikan sedikit jarak tambahan di atas kotak jika diperlukan */
+    margin-top: 20px; 
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); /* Menambah bayangan agar lebih elegan */
+}
+
+.logo-img {
+    width: 80px;
+    height: auto;
+}
+
+.system-title {
+    color: #3b71ca;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+/* Form Styling Underline */
+.form-underline {
+    border: none;
+    border-bottom: 2px solid #ced4da;
+    border-radius: 0;
+    width: 100%;
+    padding: 8px 35px; /* Spasi untuk ikon */
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-underline:focus {
+    border-bottom-color: #3b71ca;
+}
+
+/* Penempatan Ikon UT */
+.input-with-icon {
+    position: relative;
+}
+
+.input-with-icon i {
+    position: absolute;
+    left: 0;
+    bottom: 8px;
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+.btn-primary-ut {
+    background-color: #3b71ca;
+    border: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-primary-ut:hover {
+    background-color: #2a5298;
+}
+
+.extra-links a {
+    text-decoration: none;
+    color: #3b71ca;
+    font-size: 0.9rem;
+}
+
+
+/*dashboard*/
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+}
+
+.navbar-nav .nav-link.active {
+    color: #ffc107 !important; /* Warna kuning UT untuk menu aktif */
+}
+
+.card {
+    border-radius: 15px;
+}
+
+/* Background Grid tetap dipertahankan agar konsisten dengan Login */
+body {
+    background-color: #f8f9fa;
+    background-image: radial-gradient(#dee2e6 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* Efek pada navigasi diatas dashboard pada Link Navigasi Utama */
+.navbar-nav .nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffc107 !important; /* Berubah jadi kuning khas UT */
+}
+
+/* Animasi Garis Bawah saat Hover */
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #ffc107;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 80%;
+}
+/* pada sub navigasi */
+/* Styling Item Dropdown */
+.dropdown-item {
+    padding: 10px 20px;
+    transition: all 0.2s ease;
+    border-radius: 4px;
+}
+
+/* Efek saat Kursor di Atas Menu Dropdown */
+.dropdown-item:hover {
+    background-color: #f0f4ff; /* Biru sangat muda */
+    color: #1a438e;
+    padding-left: 25px; /* Memberikan efek teks sedikit bergeser ke kanan */
+}
+
+/* Efek Tombol Cari */
+.btn-warning {
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn-warning:hover {
+    transform: translateY(-2px); /* Tombol sedikit naik */
+    background-color: #e5ac00;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/*css logo*/
+.navbar-brand img {
+    /* Memberikan efek bayangan putih di sekeliling logo biru */
+    filter: drop-shadow(0 0 2px white) drop-shadow(0 0 5px white);
+}
+
+/*css pencarian*/
+/* Container Pencarian */
+.search-container {
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+/* Mempercantik Input Group */
+.input-group {
+    background: #ffffff;
+    border-radius: 12px; /* Lebih melengkung agar terlihat modern */
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #e0e0e0;
+}
+
+/* Efek saat Input diklik (Fokus) */
+.input-group:focus-within {
+    box-shadow: 0 10px 25px rgba(59, 113, 202, 0.15); /* Bayangan biru halus */
+    border-color: #3b71ca;
+    transform: translateY(-2px); /* Sedikit naik saat aktif */
+}
+
+.input-group-text {
+    background-color: transparent !important;
+    border: none;
+    padding-left: 20px;
+    color: #6c757d;
+}
+
+.form-control {
+    border: none !important;
+    padding: 15px 10px;
+    box-shadow: none !important; /* Menghapus outline biru bawaan browser */
+}
+
+/* Tombol Cari yang Lebih Stand Out */
+.btn-warning-ut {
+    background-color: #ffc107;
+    border: none;
+    padding: 0 30px;
+    font-weight: 700;
+    color: #002d5d;
+    transition: all 0.3s ease;
+}
+
+.btn-warning-ut:hover {
+    background-color: #e5ac00;
+    letter-spacing: 1px; /* Efek teks sedikit melebar saat di-hover */
+}

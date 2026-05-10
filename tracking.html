@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking Pengiriman - SITTA UT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color: #1a438e;">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="dashboard.html">SITTA UT</a>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="card border-0 shadow-sm p-4">
+            <h3 class="fw-bold mb-4">Tracking Pengiriman</h3>
+            
+            <div class="search-box mb-4">
+                <label class="form-label fw-bold">Masukkan Nomor Delivery Order (DO)</label>
+                <div class="input-group" style="max-width: 500px;">
+                    <input type="text" id="inputDO" class="form-control" placeholder="Contoh: 2023001234">
+                    <button class="btn btn-warning fw-bold" id="btnCari">Cari</button>
+                </div>
+            </div>
+
+            <div id="resultArea" style="display: none;">
+                <div class="alert alert-info">Nomor DO: <strong id="displayDO"></strong></div>
+                <table class="table table-bordered bg-white">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>No</th>
+                            <th>Waktu</th>
+                            <th>Keterangan</th>
+                        </tr>
+                    </thead>
+                    <tbody id="trackingData"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
